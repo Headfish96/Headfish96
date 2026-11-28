@@ -1,0 +1,45 @@
+{
+  "tool": "Built-in image_gen",
+  "assets": [
+    {
+      "id": "rtos",
+      "file": "rtos.webp",
+      "prompt": "Use case: stylized-concept. Asset type: portfolio project thumbnail, landscape 3:2. Create a refined editorial 3D illustration of an embedded software testing workstation: a compact industrial control console, a small circuit board, oscilloscope with teal waveform, restrained navy and mint objects on a very pale blue studio background. Soft daylight, tactile matte materials, realistic recognizable objects, generous clean composition, no text, no labels, no architecture diagram, no weapons, no people. Cohesive professional engineering portfolio art direction."
+    },
+    {
+      "id": "serial-simulator",
+      "file": "serial-simulator.webp",
+      "prompt": "Use case: stylized-concept. Asset type: professional software portfolio thumbnail, landscape 3:2. Refined editorial 3D still life of a laptop displaying abstract send and receive message blocks beside a recognizable DB9 serial connector and coiled serial cable, compact desktop test instrument. Recognizable physical objects, soft daylight, tactile matte materials, pale blue studio backdrop, restrained navy and mint palette with tiny warm accents. Clean generous composition, consistent series. No legible text, no labels, no logos, no architecture diagram, no people. This is a conceptual illustration, not actual app screenshot."
+    },
+    {
+      "id": "mds",
+      "file": "mds.webp",
+      "prompt": "Use case: stylized-concept. Asset type: professional software portfolio thumbnail, landscape 3:2. Refined editorial 3D still life of a widescreen desktop monitor showing a cinematic timeline with video thumbnails, audio waveforms and image clips, a small speaker and film clapper beside it. Recognizable physical objects, soft daylight, tactile matte materials, pale blue studio backdrop, restrained navy and mint palette with tiny warm accents. Clean generous composition, consistent series. No legible text, no labels, no logos, no architecture diagram, no people. This is a conceptual illustration, not actual app screenshot."
+    },
+    {
+      "id": "piyou",
+      "file": "piyou.webp",
+      "prompt": "Use case: stylized-concept. Asset type: professional software portfolio thumbnail, landscape 3:2. Refined editorial 3D still life of a tablet with a friendly rounded animal character waving, a toothbrush and little bowl with spoon beside it, and a small smartwatch, conveying a child daily habit game. Recognizable physical objects, soft daylight, tactile matte materials, pale blue studio backdrop, restrained navy and mint palette with tiny warm accents. Clean generous composition, consistent series. No legible text, no labels, no logos, no architecture diagram, no people. This is a conceptual illustration, not actual app screenshot."
+    },
+    {
+      "id": "billage",
+      "file": "billage.webp",
+      "prompt": "Use case: stylized-concept. Asset type: professional software portfolio thumbnail, landscape 3:2. Refined editorial 3D still life of two smartphones with simple abstract transaction cards, a signed paper agreement with pen, and small stacks of coins, conveying trusted lending between friends. Recognizable physical objects, soft daylight, tactile matte materials, pale blue studio backdrop, restrained navy and mint palette with tiny warm accents. Clean generous composition, consistent series. No legible text, no labels, no logos, no architecture diagram, no people. This is a conceptual illustration, not actual app screenshot."
+    },
+    {
+      "id": "codehive",
+      "file": "codehive.webp",
+      "prompt": "Use case: stylized-concept. Asset type: professional software portfolio thumbnail, landscape 3:2. Refined editorial 3D still life of two laptops facing each other with colorful abstract code lines and matching collaborative cursors, a headset and small notebook, conveying online coding study. Recognizable physical objects, soft daylight, tactile matte materials, pale blue studio backdrop, restrained navy and mint palette with tiny warm accents. Clean generous composition, consistent series. No legible text, no labels, no logos, no architecture diagram, no people. This is a conceptual illustration, not actual app screenshot."
+    },
+    {
+      "id": "flightstick",
+      "file": "flightstick.webp",
+      "prompt": "Use case: stylized-concept. Asset type: professional software portfolio thumbnail, landscape 3:2. Refined editorial 3D still life of a realistic black desktop flight joystick with buttons and a laptop showing joystick axes and teal input bars. Recognizable physical objects, soft daylight, tactile matte materials, pale blue studio backdrop, restrained navy and mint palette with tiny warm accents. Clean generous composition, consistent series. No legible text, no labels, no logos, no architecture diagram, no people. This is a conceptual illustration, not actual app screenshot."
+    },
+    {
+      "id": "model-transition",
+      "file": "model-transition.webp",
+      "prompt": "Use case: stylized-concept. Asset type: professional software portfolio thumbnail, landscape 3:2. Refined editorial 3D still life of three compact navy server towers with a small cluster of mint modular model blocks and a monitor with a simple progress chart, conveying model deployment comparison. Recognizable physical objects, soft daylight, tactile matte materials, pale blue studio backdrop, restrained navy and mint palette with tiny warm accents. Clean generous composition, consistent series. No legible text, no labels, no logos, no architecture diagram, no people. This is a conceptual illustration, not actual app screenshot."
+    }
+  ]
+}
