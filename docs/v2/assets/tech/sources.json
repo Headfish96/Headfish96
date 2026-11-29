@@ -1,0 +1,47 @@
+{
+  "use": "Identify technologies used in the projects. Original logo files are displayed without recoloring or distortion.",
+  "logos": [
+    {
+      "file": "vxworks.svg",
+      "name": "VxWorks",
+      "owner": "Wind River",
+      "source": "https://commons.wikimedia.org/wiki/File:VxWorks_textlogo.svg",
+      "note": "Wikimedia Commons vector reproduction of the Wind River VxWorks mark; vectorized by Vulphere; PD-textlogo; trademark retained"
+    },
+    {
+      "file": "mediapipe.svg",
+      "name": "MediaPipe",
+      "source": "https://developers.google.com/static/mediapipe/images/mediapipe_icon.svg"
+    },
+    {
+      "file": "unity.png",
+      "name": "Unity",
+      "source": "https://cdn.sanity.io/images/fuvbjjlp/production/01c082f3046cc45548249c31406aeffd0a9a738e-296x100.png",
+      "reference": "https://unity.com/legal/branding-trademarks"
+    },
+    {
+      "file": "python.svg",
+      "name": "Python",
+      "source": "https://www.python.org/static/community_logos/python-logo-generic.svg",
+      "reference": "https://www.python.org/community/logos/"
+    },
+    {
+      "file": "gstreamer.svg",
+      "name": "GStreamer",
+      "source": "https://gstreamer.freedesktop.org/data/images/artwork/gstreamer-logo.svg",
+      "reference": "https://gstreamer.freedesktop.org/artwork/"
+    },
+    {
+      "file": "kubernetes.svg",
+      "name": "Kubernetes",
+      "source": "https://raw.githubusercontent.com/cncf/artwork/main/projects/kubernetes/horizontal/color/kubernetes-horizontal-color.svg",
+      "reference": "https://github.com/cncf/artwork/tree/main/projects/kubernetes"
+    },
+    {
+      "file": "spring.svg",
+      "name": "Spring",
+      "source": "https://docs.spring.io/spring-security/reference/_/img/spring-logo.svg",
+      "reference": "https://spring.io/trademarks"
+    }
+  ]
+}
