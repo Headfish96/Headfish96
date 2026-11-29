@@ -44,3 +44,16 @@ body[data-page=case] .wrap>.project-technologies{margin:0 0 48px}
 .milestone-award{display:block;width:fit-content;background:var(--mint);color:var(--green);padding:4px 9px;font-size:13px;margin-top:12px;border-radius:2px}
 .milestone-project{display:block;width:fit-content;font-size:14px;color:var(--green);border-bottom:1px solid #b5cfc4;margin-top:12px;line-height:1.8}
 @media(max-width:650px){.career-node{padding-left:30px;padding-bottom:18px}.career-node:before{width:13px;height:13px;left:1px;top:25px}.career-node:not(:last-child):after{left:6px;top:38px;bottom:-25px}.career-timeline .career-detail summary{padding:18px 38px 20px 0}.career-timeline .career-date{font-size:17px;margin-bottom:8px}.career-timeline .career-heading>strong{font-size:23px}.career-timeline .career-role{font-size:16px}.career-timeline .career-desc{font-size:15px}.career-timeline .career-body{padding:0 0 26px}.milestones{padding-left:18px}.milestone:before{left:-22px}.milestone h4{font-size:16px}.milestone time{font-size:13px}.career-timeline .toggle{right:0;top:20px}.milestone-award{font-size:12px}.milestone-project{font-size:13px}}
+/* Portfolio identity and concise section headers. */
+.v2-header>.v2-wrap{justify-content:flex-end;height:76px}
+.v2-hero{padding:76px 0 70px;max-width:920px}
+.v2-hero h1{font-size:64px;letter-spacing:-.045em;margin-bottom:14px}
+.hero-role{font-size:26px;font-weight:600;letter-spacing:-.035em;line-height:1.5;margin:0 0 22px}
+.hero-intro{font-size:19px;max-width:820px;line-height:1.85}
+.v2-section-head .career-english{font-size:17px;font-weight:550;letter-spacing:.015em;color:var(--green)}
+.unity-implementation{max-width:850px;margin:30px 0 56px}
+.mds-interface{margin:30px 0 52px}
+.mds-interface img{width:100%;border:1px solid var(--line);border-radius:3px}
+@media(max-width:650px){.v2-header>.v2-wrap{height:66px}.v2-hero{padding:50px 0 46px}.v2-hero h1{font-size:48px}.hero-role{font-size:21px;max-width:320px;margin-bottom:20px}.hero-intro{font-size:16px}.v2-section-head:has(.career-english){display:flex;align-items:baseline;gap:16px}.v2-section-head .career-english{font-size:14px;margin:0}.unity-implementation{margin:20px 0 36px}}
+.mds-interface{padding:0;background:transparent;border:0}
+.mds-interface img{max-height:none;object-fit:contain}
