@@ -1,8 +1,12 @@
 # MDS · Multimodal Data Sender · 구조와 구현
 
-**담당 역할:** 요구사항 구체화 · AI 구현 결과 확인 · 오류·사용 흐름 개선
+**개발 완료 · K-DEX 2026 시연**
 
-[웹 포트폴리오](https://headfish96.github.io/Headfish96/projects/mds.html)
+[예제 실행](https://headfish96.github.io/Headfish96/examples/mds/) · [Python 코드와 테스트](https://github.com/Headfish96/Headfish96/tree/main/docs/examples/mds)
+
+**담당 역할:** Python 송신 엔진 개발 · 타임라인 편집 · 프레임 동기화 검증
+
+[웹 포트폴리오](https://headfish96.github.io/Headfish96/v2/projects/mds.html)
 
 ## 시나리오를 편집하고 실행 결과를 확인하는 흐름
 

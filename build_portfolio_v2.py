@@ -11,11 +11,11 @@ titles={'rtos':'RTOS / VxWorks','mds':'MDS','model-transition':'Kubernetes 모�
 for i,p in projects.items(): p['display']=titles.get(i,p['title'])
 projects['rtos']['tags']=['C','VxWorks','RTOS','시험평가']
 projects['mds']['role']='요구 정의 · Python/GStreamer 개발 · 동기화·중복 전송 검증'
-projects['mds']['tags']=['Python','GStreamer','미디어 송신','AI 협업']
+projects['mds']['tags']=['Python','GStreamer','RTSP','HTTP']
 projects['model-transition']['role']='제1저자 · 모델 세트 전환 설계 · 프로토타입·비교 실험'
 projects['model-transition']['status']='한국통신학회 2026 하계종합학술발표회'
-projects['mds']['category']='Personal Project / Media Tool'
-projects['mds']['status']='개인 프로젝트 · 개발 중'
+projects['mds']['category']='Data Platform / Media Tool'
+projects['mds']['status']='개발 완료 · K-DEX 2026 시연'
 projects['piyou']['category']='On-device AI / Computer Vision'
 projects['piyou']['subtitle']='기기에서 식사·양치 동작을 인식하는 아동 생활습관 서비스'
 tech={'rtos': [('vxworks.svg', 'VxWorks', '실시간 제어')],
@@ -66,7 +66,7 @@ for id in order:
  if id=='piyou':
   src=src.replace('식사·양치 활동에 게임과 동작 인식을 결합한 아동 생활습관 개선 서비스입니다.', 'MediaPipe 기반 온디바이스 AI로 얼굴·손의 움직임을 인식하고 식사·양치 게임에 연결한 아동 생활습관 개선 서비스입니다.')
  if id=='mds':
-  src=src.replace('요구사항 구체화 · AI 구현 결과 확인 · 오류·사용 흐름 개선',projects[id]['role'])
+  src=src.replace('Python 송신 엔진 개발 · 타임라인 편집 · 프레임 동기화 검증',projects[id]['role'])
  if id=='model-transition':
   src=src.replace('모델 세트 전환 아키텍처 공동 연구 · 프로토타입·실험 결과 정리',projects[id]['role'])
  src=re.sub(r'<a[^>]*href="https://coder-angrybird.tistory.com/"[^>]*>.*?</a>','',src)

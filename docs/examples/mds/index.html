@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>영상 프레임과 메타데이터 동기화 실험 · 최하영</title>
+  <meta name="description" content="프레임 4개를 이용해 도착 순서와 식별자 기반 연결 방식을 비교합니다.">
+  <link rel="stylesheet" href="demo.css">
+  <script defer src="traces.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <header><a href="../../resume/#work">← 최하영 &nbsp; / &nbsp; 웹 이력서</a>
+    <a href="../../v2/projects/mds.html">MDS 프로젝트 보기 ↗</a>
+  </header>
+  <main>
+    <p class="eyebrow">MDS &nbsp; / &nbsp; 가상 데이터 실험</p>
+    <h1>어떤 설명이 이 영상과 짝일까?</h1>
+    <p class="intro">카메라 한 대에서 영상과 메타데이터를 각각 보내면 도착 순서가 달라질 수 있습니다.<br>가상의 프레임 네 개로 두 가지 연결 방식을 비교해 보세요.</p>
+    <div class="switches" role="group" aria-label="수신 조건">
+      <button data-case="ordered" aria-pressed="false">정상 도착</button>
+      <button data-case="swapped" aria-pressed="true">순서 역전</button>
+      <button data-case="missing" aria-pressed="false">한 건 누락</button>
+    </div>
+    <noscript>단계별 재생에는 JavaScript가 필요합니다. 아래 Python 코드에서 같은 결과를 확인할 수 있습니다.</noscript>
+    <section aria-label="수신 현황">
+      <div class="timeline"><b>수신 순서</b><span>먼저 도착</span><span class="line"></span><span>나중에 도착</span></div>
+      <div class="track"><strong>영상</strong><div class="cells" id="video"></div></div>
+      <div class="track"><strong>메타데이터</strong><div class="cells" id="meta"></div></div>
+      <div class="transport">
+        <button id="play">처음부터 재생</button>
+        <input type="range" id="step" min="0" max="8" value="8" aria-label="이벤트 단계">
+        <output for="step" id="clock"></output>
+      </div>
+      <div class="pairs">
+        <article><h2>도착 순서로 연결</h2><p>각 경로에서 먼저 받은 값끼리 연결</p><div id="fifo"></div></article>
+        <article><h2>프레임 번호로 연결</h2><p>같은 채널에서 같은 번호끼리 연결</p><div id="matched"></div></article>
+      </div>
+      <p id="insight" aria-live="polite"></p>
+    </section>
+    <footer>
+      <div><b>예제의 범위</b>
+        <p>Python으로 만든 가상 이벤트를 브라우저에서 단계별로 재생합니다. 이 예제의 대기 시간은 220ms입니다. 실제 영상 전송이나 운영 성능 측정은 포함하지 않습니다.</p></div>
+      <a href="https://github.com/Headfish96/Headfish96/tree/main/docs/examples/mds">Python 코드와 테스트 ↗</a>
+    </footer>
+  </main>
+</body>
+</html>
